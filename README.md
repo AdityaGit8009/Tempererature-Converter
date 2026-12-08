@@ -4,6 +4,8 @@ Enter a temperature in Celsius, Fahrenheit, or Kelvin to update the other two fi
 
 [Open the live converter](https://adityagit8009.github.io/Tempererature-Converter/)
 
+[Open the live demo on Vercel](https://adityagit-temperature-converter.vercel.app)
+
 ## Run locally
 
 Download or clone the repository and open [index.html](index.html) in a browser. All three application files are local, so the converter also works offline.
